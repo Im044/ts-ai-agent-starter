@@ -1,0 +1,30 @@
+{
+  "name": "ts-ai-agent-starter",
+  "version": "1.0.0",
+  "description": "Lightweight, production-ready TypeScript AI agent & tool-calling starter inspired by trending TypeScript agent architectures.",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "start": "node dist/src/index.js",
+    "dev": "node --experimental-strip-types src/index.ts",
+    "test": "tsc && node --test dist/tests/*.test.js"
+  },
+  "keywords": [
+    "typescript",
+    "ai-agent",
+    "cli",
+    "tool-calling",
+    "starter"
+  ],
+  "author": "MOHD MUFFASIL <90241859+Im044@users.noreply.github.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
